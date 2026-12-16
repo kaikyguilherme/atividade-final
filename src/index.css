@@ -1,0 +1,76 @@
+:root {
+  --primary: #7a3e55;
+  --primary-dark: #5d2d40;
+  --primary-soft: #f7edf1;
+  --accent: #bd7189;
+  --ink: #34252b;
+  --muted: #76666c;
+  --line: #eadde2;
+  --surface: #ffffff;
+  --cream: #fffafc;
+  --shadow: 0 12px 35px rgba(93, 45, 64, 0.08);
+  --sans: Inter, "Segoe UI", Arial, sans-serif;
+  --heading: Georgia, "Times New Roman", serif;
+
+  font-family: var(--sans);
+  font-size: 16px;
+  line-height: 1.5;
+  color: var(--ink);
+  background: var(--cream);
+  font-synthesis: none;
+  text-rendering: optimizeLegibility;
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+}
+
+body {
+  margin: 0;
+  min-width: 320px;
+  background: var(--cream);
+}
+
+#root {
+  min-height: 100svh;
+}
+
+*,
+*::before,
+*::after {
+  box-sizing: border-box;
+}
+
+button,
+input {
+  font: inherit;
+}
+
+button {
+  background: none;
+  border: none;
+  appearance: none;
+  cursor: pointer;
+}
+
+button,
+a {
+  -webkit-tap-highlight-color: transparent;
+}
+
+button:focus-visible,
+input:focus-visible,
+a:focus-visible {
+  outline: 3px solid rgba(189, 113, 137, 0.35);
+  outline-offset: 3px;
+}
+
+h1,
+h2,
+h3 {
+  font-family: var(--heading);
+  color: var(--primary-dark);
+}
+
+h1 {
+  margin: 0;
+  font-weight: 600;
+}

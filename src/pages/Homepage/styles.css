@@ -1,0 +1,223 @@
+.home-container {
+  max-width: 1200px;
+  margin: 0 auto;
+  padding: 32px 20px 20px;
+}
+
+/* Hero Section */
+.hero-section {
+  background: linear-gradient(135deg, #fff 0%, #f7edf1 100%);
+  border: 1px solid var(--line);
+  border-radius: 20px;
+  padding: 72px 40px;
+  text-align: center;
+  margin-bottom: 60px;
+}
+
+.hero-badge {
+  display: inline-block;
+  background: #fff;
+  color: var(--primary);
+  font-weight: 600;
+  font-size: 0.85rem;
+  padding: 6px 16px;
+  border-radius: 20px;
+  margin-bottom: 16px;
+}
+
+.hero-content h1 {
+  color: var(--primary-dark);
+  font-size: clamp(2.2rem, 5vw, 3.5rem);
+  max-width: 750px;
+  margin: 0 auto 16px auto;
+  line-height: 1.25;
+}
+
+.hero-content p {
+  color: var(--muted);
+  font-size: 1.05rem;
+  max-width: 620px;
+  margin: 0 auto 30px auto;
+  line-height: 1.5;
+}
+
+.hero-botoes {
+  display: flex;
+  justify-content: center;
+  gap: 15px;
+  flex-wrap: wrap;
+}
+
+.btn-primario {
+  background-color: var(--primary);
+  color: #ffffff;
+  text-decoration: none;
+  padding: 14px 28px;
+  border: 0;
+  border-radius: 10px;
+  font-weight: 600;
+  transition: background 0.2s;
+}
+
+.btn-primario:hover {
+  background-color: var(--primary-dark);
+}
+
+.btn-secundario {
+  background-color: #ffffff;
+  color: var(--primary-dark);
+  border: 1px solid #ddbcca;
+  text-decoration: none;
+  padding: 14px 28px;
+  border-radius: 10px;
+  font-weight: 600;
+  transition: background 0.2s;
+}
+
+.btn-secundario:hover {
+  background-color: #fdf2f5;
+}
+
+/* Vantagens */
+.secao-vantagens {
+  margin-bottom: 60px;
+}
+
+.secao-titulo {
+  text-align: center;
+  margin-bottom: 35px;
+}
+
+.secao-titulo h2 {
+  color: var(--primary-dark);
+  font-size: 1.8rem;
+  margin-bottom: 8px;
+}
+
+.secao-titulo p {
+  color: var(--muted);
+}
+
+.grade-vantagens {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(240px, 1fr));
+  gap: 20px;
+}
+
+.card-vantagem {
+  background: #ffffff;
+  border: 1px solid var(--line);
+  border-radius: 14px;
+  padding: 24px;
+  box-shadow: 0 8px 24px rgba(93, 45, 64, 0.05);
+}
+
+.icone-numero {
+  width: 36px;
+  height: 36px;
+  background: var(--primary-soft);
+  color: var(--primary);
+  font-weight: bold;
+  border-radius: 50%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  margin-bottom: 14px;
+}
+
+.card-vantagem h3 {
+  color: var(--primary-dark);
+  font-size: 1.15rem;
+  margin-bottom: 8px;
+}
+
+.card-vantagem p {
+  color: var(--muted);
+  font-size: 0.92rem;
+  line-height: 1.5;
+}
+
+/* Cuidados Pós-Depilação */
+.secao-cuidados {
+  margin-bottom: 60px;
+}
+
+.cuidados-box {
+  background: #ffffff;
+  border: 1px solid var(--line);
+  border-left: 6px solid var(--primary);
+  border-radius: 12px;
+  padding: 35px;
+}
+
+.cuidados-box h2 {
+  color: var(--primary-dark);
+  font-size: 1.7rem;
+  margin-bottom: 8px;
+}
+
+.subtitulo-cuidados {
+  color: var(--muted);
+  margin-bottom: 24px;
+}
+
+.lista-cuidados {
+  list-style: none;
+  padding: 0;
+  display: flex;
+  flex-direction: column;
+  gap: 14px;
+}
+
+.lista-cuidados li {
+  display: flex;
+  align-items: flex-start;
+  gap: 12px;
+  color: #333;
+  font-size: 1rem;
+  line-height: 1.4;
+}
+
+.check-icone {
+  width: 28px;
+  height: 28px;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  background: var(--primary-soft);
+  color: var(--primary);
+  border-radius: 50%;
+  flex-shrink: 0;
+}
+
+/* CTA Final */
+.cta-final {
+  text-align: center;
+  background: var(--primary-dark);
+  color: #ffffff;
+  padding: 45px 20px;
+  border-radius: 16px;
+  margin-bottom: 20px;
+}
+
+.cta-final h2 {
+  font-size: 1.8rem;
+  margin-bottom: 10px;
+}
+
+.cta-final p {
+  color: #f0dce2;
+  margin-bottom: 25px;
+}
+
+@media (max-width: 768px) {
+  .hero-section {
+    padding: 40px 20px;
+  }
+  .hero-content h1 {
+    font-size: 1.75rem;
+  }
+  .cuidados-box {
+    padding: 24px 18px;
+  }
+}

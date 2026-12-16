@@ -1,0 +1,122 @@
+.cabecalho {
+  width: 100%;
+  height: 82px;
+  padding: 0 max(24px, calc((100% - 1200px) / 2));
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 24px;
+  background: #fdf2f5;
+  border-bottom: 1px solid #f0e4e8;
+  position: sticky;
+  top: 0;
+  z-index: 20;
+}
+
+.marca {
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+  justify-content: center;
+  margin: 0;
+  padding: 6px 0;
+  background: none;
+  border: none;
+  border-radius: 0;
+  appearance: none;
+  color: #5c2b3d;
+  cursor: pointer;
+  text-align: left;
+  box-shadow: none;
+}
+
+.marca:hover,
+.marca:active,
+.marca:focus {
+  background: none;
+  border: none;
+  box-shadow: none;
+}
+
+.marca-nome {
+  display: block;
+  color: #5c2b3d;
+  font-family: Georgia, "Times New Roman", serif;
+  font-size: 1.45rem;
+  font-weight: 700;
+  line-height: 1.1;
+}
+
+.marca-slogan {
+  display: block;
+  margin-top: 5px;
+  color: #76666c;
+  font-size: 0.72rem;
+  line-height: 1.2;
+  letter-spacing: 0.12em;
+  text-transform: uppercase;
+}
+
+.menu-nav {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+}
+
+.btn-nav {
+  min-height: 42px;
+  margin: 0;
+  padding: 10px 16px;
+  background: none;
+  border: none;
+  border-radius: 8px;
+  appearance: none;
+  color: #76666c;
+  font-weight: 700;
+  cursor: pointer;
+  box-shadow: none;
+  transition: color 0.2s ease, background-color 0.2s ease;
+}
+
+.btn-nav:hover {
+  color: #5c2b3d;
+  background: rgba(184, 93, 121, 0.10);
+}
+
+.btn-nav.ativo {
+  color: #ffffff;
+  background: #b85d79;
+  box-shadow: 0 4px 12px rgba(184, 93, 121, 0.18);
+}
+
+.btn-nav.ativo:hover {
+  color: #ffffff;
+  background: #5c2b3d;
+}
+
+@media (max-width: 620px) {
+  .cabecalho {
+    height: auto;
+    min-height: 74px;
+    padding: 12px 16px;
+    gap: 10px;
+  }
+
+  .marca-slogan {
+    display: none;
+  }
+
+  .marca-nome {
+    font-size: 1.05rem;
+  }
+
+  .menu-nav {
+    gap: 2px;
+  }
+
+  .btn-nav {
+    min-height: 38px;
+    padding: 8px;
+    font-size: 0.78rem;
+  }
+}
