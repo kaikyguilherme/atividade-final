@@ -67,7 +67,7 @@ export function ServicosPage() {
       return;
     }
 
-    const telefoneMae = '5571999999999'; // Substitua pelo WhatsApp real da sua mãe
+    const telefoneMae = '5571986362659'; 
 
     const listaTexto = carrinho
       .map((item) => `• ${item.nome} (R$ ${item.preco.toFixed(2).replace('.', ',')})`)
